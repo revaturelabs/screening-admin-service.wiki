@@ -1,3 +1,3 @@
-##Question Organization
+## Question Organization
 
 Questions are associated with a particular bucket, and each bucket contains questions relevant to to a particular topic. Generally, a bucket should hold multiple variations of the same question, so that all candidates will not be asked the exact same questions. Multiple buckets are organized into categories, which are associated with broader topics, such as Java, SQL, JavaScript, etc. Skill type refers to expected skills required when being interviewed. Each skill type can contain multiple different categories, and a single category can be associated with multiple skill types. The weight is associated with a particular skill type-category pairing, and dictates the importance of this category in relation to other categories in a particular skill type.
