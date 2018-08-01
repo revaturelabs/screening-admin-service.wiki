@@ -21,7 +21,7 @@ Documentation is provided with Javadocs. Javadocs are HTML pages that are easy t
 * Tada!
 
 Most likely, running the javadoc tool will generate a lot of errors / warnings, but these can be ignored as they are not fatal in generating the HTML documents. These could probably cleared up with some additional configuration, in the future. To view our javadocs, go to
-[Javadocs](https://htmlpreview.github.io/?https://github.com/revaturelabs/screening-admin-service/blob/1805-Feature-SkillType-Javadocs/index.html)
+[Javadocs](https://htmlpreview.github.io/?https://github.com/revaturelabs/screening-admin-service/blob/1805-Showcase/docs/index.html)
 
 Swagger annotations have also been added to provide a model of the API.
 To view Swagger documentation, start the screening-admin-service and navigate to:\<hostName:portNumber>/screening-admin/users/documentation/v2/api-docs
