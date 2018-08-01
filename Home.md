@@ -8,7 +8,8 @@ The project was created with the intent of combining several related Gambit serv
 See README!
 
 Testing was done with an in-memory H2 database. Necessary data to create & populate this database lives in the following files (in src/main/resources): application.yml, data.sql, and schema.sql.
-From the spring documentation: “Be careful when switching from in-memory to a ‘real’ database that you do not make assumptions about the existence of the tables and data in the new platform. . . In a JPA-based app, you can choose to let Hibernate create the schema or use schema.sql, but you cannot do both. Make sure to disable spring.jpa.hibernate.ddl-auto if you use schema.sql.”
+
+From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html): “Be careful when switching from in-memory to a ‘real’ database that you do not make assumptions about the existence of the tables and data in the new platform. . . In a JPA-based app, you can choose to let Hibernate create the schema or use schema.sql, but you cannot do both. Make sure to disable spring.jpa.hibernate.ddl-auto if you use schema.sql.”
 
 # Documentation
 Documentation is provided with Javadocs. Javadocs are HTML pages that are easy to navigate and read. The javadocs program is part of the JDK, so no additional software needs to be downloaded. To generate your own javadocs: 
