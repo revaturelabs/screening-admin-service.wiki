@@ -16,7 +16,7 @@ Documentation is provided with Javadocs. Javadocs are HTML pages that are easy t
   * NOTE: Unfortunately javadoc does not read input from stdin, and using a method like `find -name *.java -exec javadoc {} \;` will overwrite output files for each call
   * Can easily generate a list by running the following command (in Bash):
     * `find -name *.java | awk 'BEGIN{ORS=" "}{print}'`
-* Run `javadoc \<paste output of awk command here>` 
+* Run `javadoc <paste output of awk command here>` 
 * Tada!
 
 Most likely, running the javadoc tool will generate a lot of errors / warnings, but these can be ignored for the most part. These could probably cleared up with some additional configuration, but they are not fatal in generating the HTML documents. To view our javadocs, go to
