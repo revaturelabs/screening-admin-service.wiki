@@ -13,7 +13,7 @@ From the spring documentation: “Be careful when switching from in-memory to a 
 # Documentation
 Documentation is provided with Javadocs. Javadocs are HTML pages that are easy to navigate and read. The javadocs program is part of the JDK, so no additional software needs to be downloaded. To generate your own javadocs: 
 * Get a list of all the java files in your project separated by spaces (including pathnames)
-* * NOTE: Unfortunately javadoc does not read input from stdin, and using a method like find -name *.java -exec javadoc {} \; will overwrite output files for each call
+   *NOTE: Unfortunately javadoc does not read input from stdin, and using a method like find -name *.java -exec javadoc {} \; will overwrite output files for each call
 Can easily generate a list by running the following command:
 find -name *.java | awk 'BEGIN{ORS=" "}{print}'
 Run javadoc <paste output of awk command here> 
