@@ -18,6 +18,10 @@ Documentation is provided with Javadocs. Javadocs are HTML pages that are easy t
   * Can easily generate a list by running the following command (in Bash):
     * `find -name *.java | awk 'BEGIN{ORS=" "}{print}'`
 * Run `javadoc <paste output of awk command here>` 
+  * Some useful options here will be:
+    * `-private` - show all public/protected/default/private data members and methods of a class
+    * `-d` - specifies the directory to place output files
+    * `-author` - uses the @author annotation in each class
 * Tada!
 
 Most likely, running the javadoc tool will generate a lot of errors / warnings, but these can be ignored as they are not fatal in generating the HTML documents. These could probably cleared up with some additional configuration, in the future. To view our javadocs, go to
