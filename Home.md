@@ -14,9 +14,9 @@ From the spring documentation: “Be careful when switching from in-memory to a 
 Documentation is provided with Javadocs. Javadocs are HTML pages that are easy to navigate and read. The javadocs program is part of the JDK, so no additional software needs to be downloaded. To generate your own javadocs: 
 * Get a list of all the java files in your project separated by spaces (including pathnames)
   * NOTE: Unfortunately javadoc does not read input from stdin, and using a method like find -name *.java -exec javadoc {} \; will overwrite output files for each call
-  * Can easily generate a list by running the following command:
+  * Can easily generate a list by running the following command (in Bash):
     * find -name *.java | awk 'BEGIN{ORS=" "}{print}'
-* Run javadoc <paste output of awk command here> 
+* Run javadoc /<paste output of awk command here/> 
 * Tada!
 
 Most likely, running the javadoc tool will generate a lot of errors / warnings, but these can be ignored for the most part. These could probably cleared up with some additional configuration, but they are not fatal in generating the HTML documents. To view our javadocs, go to
