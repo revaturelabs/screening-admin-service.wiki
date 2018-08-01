@@ -1,7 +1,26 @@
 # Screening Admin Service:
 
-The screening admin service works in tangent with Janus to provide administrators control over questions asked during candidate screenings.
+The screening admin service works in tangent with Janus to provide administrators control over questions asked during candidate screenings. The functionality that this application affords administrators with is the ability to modify questions and their respective organizational hierarchies. The service provides CRUD functionality to the following Caliber entities: question, question-bucket, skill-type, category, and weight.
+
+The project was created with the intent of combining several related Gambit services into a single entity. Projects that were packaged together include: question-service, question-bucket-service, and skills-service. The intent of combining these services is to provide a more manageable micro-service architecture. 
+
+# Configuration
+See README!
+
+Testing was done with an in-memory H2 database. Necessary data to create & populate this database lives in the following files (in src/main/resources): application.yml, data.sql, and schema.sql.
+From the spring documentation: “Be careful when switching from in-memory to a ‘real’ database that you do not make assumptions about the existence of the tables and data in the new platform. . . In a JPA-based app, you can choose to let Hibernate create the schema or use schema.sql, but you cannot do both. Make sure to disable spring.jpa.hibernate.ddl-auto if you use schema.sql.”
 
 # Documentation
-testing this out...
+Documentation is provided with Javadocs. Javadocs are HTML pages that are easy to navigate and read. The javadocs program is part of the JDK, so no additional software needs to be downloaded. To generate your own javadocs: 
+*Get a list of all the java files in your project separated by spaces (including pathnames)
+**NOTE: Unfortunately javadoc does not read input from stdin, and using a method like find -name *.java -exec javadoc {} \; will overwrite output files for each call
+**Can easily generate a list by running the following command:
+**find -name *.java | awk 'BEGIN{ORS=" "}{print}'
+*Run javadoc <paste output of awk command here> 
+*Tada!
+
+Most likely, running the javadoc tool will generate a lot of errors / warnings, but these can be ignored for the most part. These could probably cleared up with some additional configuration, but they are not fatal in generating the HTML documents. To view our javadocs, go to
 [Javadocs](https://htmlpreview.github.io/?https://github.com/revaturelabs/screening-admin-service/blob/1805-Feature-SkillType-Javadocs/index.html)
+
+Swagger annotations have also been added to provide a model of the api.
+To view Swagger documentation, start the screening-admin-service and navigate to: <hostName:portNumber>/screening-admin/users/documentation/v2/api-docs
