@@ -24,4 +24,4 @@ Most likely, running the javadoc tool will generate a lot of errors / warnings, 
 [Javadocs](https://htmlpreview.github.io/?https://github.com/revaturelabs/screening-admin-service/blob/1805-Feature-SkillType-Javadocs/index.html)
 
 Swagger annotations have also been added to provide a model of the API.
-To view Swagger documentation, start the screening-admin-service and navigate to: <hostName:portNumber>/screening-admin/users/documentation/v2/api-docs
+To view Swagger documentation, start the screening-admin-service and navigate to:\<hostName:portNumber>/screening-admin/users/documentation/v2/api-docs
