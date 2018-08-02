@@ -29,3 +29,6 @@ Most likely, running the javadoc tool will generate a lot of errors / warnings, 
 
 Swagger annotations have also been added to provide a model of the API.
 To view Swagger documentation, start the screening-admin-service and navigate to:\<hostName:portNumber>/screening-admin/users/documentation/v2/api-docs
+
+# Testing
+Tests were written with Postman to test functionality of endpoints for the the RESTful service. These postman tests are available in the /test/ directory. A Postman test is expected to be written for each ApiResponse that the controller returns. 
