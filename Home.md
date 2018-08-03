@@ -11,6 +11,9 @@ Testing was done with an in-memory H2 database. Necessary data to create & popul
 
 From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html): “Be careful when switching from in-memory to a ‘real’ database that you do not make assumptions about the existence of the tables and data in the new platform. . . In a JPA-based app, you can choose to let Hibernate create the schema or use schema.sql, but you cannot do both. Make sure to disable spring.jpa.hibernate.ddl-auto if you use schema.sql.”
 
+#Entity Relational Diagram
+![](https://revaturepro.slack.com/messages/DBT46ABME/convo/C2D5G635J-1528982808.000812/)
+
 # Documentation
 Documentation is provided with Javadocs. Javadocs are HTML pages that are easy to navigate and read. The javadocs program is part of the JDK, so no additional software needs to be downloaded. To generate your own javadocs: 
 * Get a list of all the java files in your project separated by spaces (including pathnames)
