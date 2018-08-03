@@ -35,3 +35,6 @@ To view Swagger documentation, start the screening-admin-service and navigate to
 
 # Testing
 Tests were written with Postman to test functionality of endpoints for the the RESTful service. These postman tests are available in the /test/ directory. A Postman test is expected to be written for each ApiResponse that the controller returns. 
+
+## Release Notes
+The screening admin service allows caliber to access and persist data from the UI. It can retrieve, create, update, and retrieve objects (Weight, SkillType, Category, Bucket, Question). 
