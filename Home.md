@@ -1,6 +1,6 @@
 # Screening Admin Service:
 
-The screening admin service works in tangent with Janus to provide administrators control over questions asked during candidate screenings. The functionality that this application affords administrators with is the ability to modify questions and their respective organizational hierarchies. The service provides CRUD functionality to the following Caliber entities: question, question-bucket, skill-type, category, and weight.
+The screening admin service provides administrators control over questions asked during candidate screenings. The functionality that this application affords administrators with is the ability to modify questions and their respective organizational hierarchies. The service provides CRUD functionality to the following Caliber entities: question, bucket, skill-type, and weight.
 
 The project was created with the intent of combining several related Gambit services into a single entity. Projects that were packaged together include: question-service, question-bucket-service, and skills-service. The intent of combining these services is to provide a more manageable micro-service architecture. 
 
@@ -34,6 +34,11 @@ Swagger annotations have also been added to provide a model of the API.
 To view Swagger documentation, start the screening-admin-service and navigate to:\<hostName:portNumber>/screening-admin/users/documentation/v2/api-docs
 
 # Testing
+
+JUnit tests were written to test each entity's service implementations. Due to refactoring of the Caliber entities, we needed a way to know whether our refactors were functioning properly and the behavior of the entities was anticipated (proper insertions, deletions, updates, etc. within the database). These tests are available in the /src/test/java/com/revature/caliber/services directory.
+
+RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/caliber/controllers.
+
 Tests were written with Postman to test functionality of endpoints for the the RESTful service. These postman tests are available in the /test/ directory. A Postman test is expected to be written for each ApiResponse that the controller returns. 
 
 ## Release Notes
