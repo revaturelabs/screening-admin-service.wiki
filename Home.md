@@ -23,8 +23,7 @@ Documentation is provided with Javadocs. Javadocs are HTML pages that are easy t
     * `-author` - uses the @author annotation in each class
 * Tada!
 
-Most likely, running the javadoc tool will generate a lot of errors / warnings, but these can be ignored as they are not fatal in generating the HTML documents. These could probably cleared up with some additional configuration, in the future. To view our javadocs, go to
-[Javadocs](https://htmlpreview.github.io/?https://github.com/revaturelabs/screening-admin-service/blob/1805-Showcase/docs/index.html)
+Most likely, running the javadoc tool will generate a lot of errors / warnings, but these can be ignored as they are not fatal in generating the HTML documents. These could probably cleared up with some additional configuration, in the future.
 
 Swagger annotations have also been added to provide a model of the API.
 To view Swagger documentation, start the screening-admin-service and navigate to:\<hostName:portNumber>/screening-admin/users/documentation/v2/api-docs
