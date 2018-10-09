@@ -8,7 +8,7 @@ This application currently uses an in-memory H2 database. Necessary data to crea
 From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html): “Be careful when switching from in-memory to a ‘real’ database that you do not make assumptions about the existence of the tables and data in the new platform. . . In a JPA-based app, you can choose to let Hibernate create the schema or use schema.sql, but you cannot do both. Make sure to disable spring.jpa.hibernate.ddl-auto if you use schema.sql.”
 
 # Entity Relational Diagram
-![Admin Service ERD](https://www.lucidchart.com/publicSegments/view/2c4903a5-18d9-44d6-95e5-b6785974d0e7/image.jpeg)
+![Admin Service ERD](https://www.lucidchart.com/publicSegments/view/771809fd-d282-40fe-952e-85723859b528/image.jpeg)
 
 # Documentation
 Documentation is provided with Javadocs. Javadocs are HTML pages that are easy to navigate and read. The javadocs program is part of the JDK, so no additional software needs to be downloaded. To generate your own javadocs: 
