@@ -1,13 +1,9 @@
 # Screening Admin Service:
 
-The screening admin service provides administrators control over questions asked during candidate screenings. The functionality that this application affords administrators with is the ability to modify questions and their respective organizational hierarchies. The service provides CRUD functionality to the following Caliber entities: question, bucket, skill-type, and weight.
+The screening admin service provides administrators control over questions asked during candidate screenings. The functionality that this application affords administrators with is the ability to modify questions and their respective organizational hierarchies. The service provides CRUD functionality to the following Screenforce entities: question, bucket, skill-type, and weight.
 
-The project was created with the intent of combining several related Gambit services into a single entity. Projects that were packaged together include: question-service, question-bucket-service, and skills-service. The intent of combining these services is to provide a more manageable micro-service architecture. 
-
-# Configuration
-See README!
-
-Testing was done with an in-memory H2 database. Necessary data to create & populate this database lives in the following files (in src/main/resources): application.yml, data.sql, and schema.sql.
+# Data persistence
+This application currently uses an in-memory H2 database. Necessary data to create & populate this database lives in src/main/resources/data.sql.
 
 From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html): “Be careful when switching from in-memory to a ‘real’ database that you do not make assumptions about the existence of the tables and data in the new platform. . . In a JPA-based app, you can choose to let Hibernate create the schema or use schema.sql, but you cannot do both. Make sure to disable spring.jpa.hibernate.ddl-auto if you use schema.sql.”
 
@@ -35,11 +31,11 @@ To view Swagger documentation, start the screening-admin-service and navigate to
 
 # Testing
 
-JUnit tests were written to test each entity's service implementations. Due to refactoring of the Caliber entities, we needed a way to know whether our refactors were functioning properly and the behavior of the entities was anticipated (proper insertions, deletions, updates, etc. within the database). These tests are available in the /src/test/java/com/revature/caliber/services directory.
+JUnit tests were written to test each entity's service implementations. Due to refactoring of the Caliber entities, we needed a way to know whether our refactors were functioning properly and the behavior of the entities was anticipated (proper insertions, deletions, updates, etc. within the database). These tests are available in the /src/test/java/com/revature/screenforce/services directory.
 
-RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/caliber/controllers.
+RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/screenforce/controllers.
 
 Tests were written with Postman to test functionality of endpoints for the the RESTful service. These postman tests are available in the /test/ directory. A Postman test is expected to be written for each ApiResponse that the controller returns. 
 
 ## Release Notes
-The screening admin service allows caliber to access and persist data from the UI. It can retrieve, create, update, and retrieve objects (Weight, SkillType, Category, Bucket, Question). 
+The screening admin service allows Screenforce to access and persist data from the UI. It can retrieve, create, update, and retrieve objects (Weight, SkillType, Bucket, Question). 
