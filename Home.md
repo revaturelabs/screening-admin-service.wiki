@@ -11,6 +11,26 @@ From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/
 ![Admin Service ERD](https://www.lucidchart.com/publicSegments/view/771809fd-d282-40fe-952e-85723859b528/image.jpeg)
 
 # Documentation
+### Making controller endpoints
+Any DELETE, PUT, PATCH request should always be validated before action. Each should have proper error status code. This is important as the front end will be relying on the HTTP Status on what to do.
+**Consistency is key**
+
+
+The current design of our REST API service is as follow. [References](https://restfulapi.net/resource-naming/)
+
+* GET request should be:
+`/collection/{id}`
+* PUT request should be:
+`/collection/{id}`
+* DELETE request should be:
+`/collection/{id}`
+
+For multiple GET/DELETE (if needed), please advice using parameter
+`/collection?id={id1},{id2}`
+
+PATCH request should be implemented as needed; PATCH can be used to do multiple update and delete(if need)
+
+### Using Javadocs ###
 Documentation is provided with Javadocs. Javadocs are HTML pages that are easy to navigate and read. The javadocs program is part of the JDK, so no additional software needs to be downloaded. To generate your own javadocs: 
 * Get a list of all the java files in your project separated by spaces (including pathnames)
   * NOTE: Unfortunately javadoc does not read input from stdin, and using a method like `find -name *.java -exec javadoc {} \;` will overwrite output files for each call
